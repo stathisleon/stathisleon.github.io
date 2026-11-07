@@ -42,6 +42,61 @@
 <BR>-->
 
 <table border="1" style="width:70%;border:solid black;">
+  	<tr>	<td colspan=4><center><B><div id="div_id">Saint Nicholas Feast Day (December 6)</div></B> </center><hr></td></tr>
+	<tr>	<td><center>Ανοιξαντάρια</center></td>
+			<td><center><a href="anoixandaria_gr.pdf">Greek</a></center></td>
+		 	<td><center><a href="b2910_Anoixantaria.pdf">English</a></center></td>
+			<td><center></center></td>
+	</tr>  
+	<tr>	<td><center>Great Litany</center></td>
+			<td><center><a href="kyrieeleison8_gr.pdf">Greek</a></center></td>
+			<td><center><a href="kyrieeleison8_en.pdf">English</a></center></td>
+		 	<td><center></center></td>
+	</tr>
+	<tr>	<td><center>Lord I have cried</center></td>
+			<td><center><a href="lord_i_have_cried_echos_02.pdf">Greek</a></center></td>
+			<td><center><a href="lihc1.pdf">English</a></center></td>
+		 	<td><center></center></td>
+	</tr>
+	<tr>	<td><center>Let my prayer be set forth</center></td>
+			<td><center></center></td>
+			<td><center><a href="lihc2.pdf">English</a></center></td>
+		 	<td><center></center></td>
+	</tr>	
+	<tr>	<td><center>Communion hymn</center></td>
+		 	<td><center></center></td>
+		 	<td><center><a href="menaion_aug15_koinonikon_P_Lambathariou.pdf">neume</a></center></td>
+		 	<td><center></center></td>
+	</tr>	
+</table>
+
+<BR>
+<BR>
+
+<table border="1" style="width:70%;border:solid black;">
+  	<!--<tr>	<td colspan=4><center><B><div id="div_id">August 15</div></B> </center><hr></td></tr>-->
+  	<tr>	<td colspan=4><center><B><div id="div_id">August 15</div></B> </center><hr></td></tr>
+	<tr>	<td><center>Modal Doxastikon</center></td>
+			<td><center></center></td>
+			<td><center><a href="aug_15_vespers_doxastikon.pdf">neume</a></center></td>
+		 	<td><center></center></td>
+	</tr>  
+	<tr>	<td><center>Νενίκηνται τῆς φύσεως οἱ ὅροι</center></td>
+			<td><center></center></td>
+			<td><center><a href="menaion_aug_15_ninth_ode.pdf">neume</a></center></td>
+		 	<td><center></center></td>
+	</tr>
+	<tr>	<td><center>Communion hymn</center></td>
+		 	<td><center></center></td>
+		 	<td><center><a href="menaion_aug15_koinonikon_P_Lambathariou.pdf">neume</a></center></td>
+		 	<td><center></center></td>
+	</tr>	
+</table>
+
+<BR>
+<BR>
+
+<table border="1" style="width:70%;border:solid black;">
    <tr>	<td colspan=3><center><B>Sunday Liturgy in 1st tone</B> </center><hr></td></tr>
 	<tr>	<td><center>Thrice Holy Hymn in 1st tone</center></td>
 		 	<td><center></center></td>
@@ -367,28 +422,6 @@
 			<td><center><a href="https://music.samonastery.org/Chrys/b1120_Sunday%20-%20Mode%201.pdf">neume</a></center></td>
 		 	<td><center></center></td>
 	</tr>-->	
-</table>
-
-<BR>
-<BR>
-
-<table border="1" style="width:70%;border:solid black;">
-  	<tr>	<td colspan=4><center><B><div id="div_id">August 15</div></B> </center><hr></td></tr>
-	<tr>	<td><center>Modal Doxastikon</center></td>
-			<td><center></center></td>
-			<td><center><a href="aug_15_vespers_doxastikon.pdf">neume</a></center></td>
-		 	<td><center></center></td>
-	</tr>  
-	<tr>	<td><center>Νενίκηνται τῆς φύσεως οἱ ὅροι</center></td>
-			<td><center></center></td>
-			<td><center><a href="menaion_aug_15_ninth_ode.pdf">neume</a></center></td>
-		 	<td><center></center></td>
-	</tr>
-	<tr>	<td><center>Communion hymn</center></td>
-		 	<td><center></center></td>
-		 	<td><center><a href="menaion_aug15_koinonikon_P_Lambathariou.pdf">neume</a></center></td>
-		 	<td><center></center></td>
-	</tr>	
 </table>
 
 <BR>
